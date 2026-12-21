@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmad Nawaz — Agentic AI Developer</title>
+  <desc id="desc">Midnight navy and champagne gold developer profile banner with abstract neural network geometry.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D19"/>
+      <stop offset="0.55" stop-color="#111D32"/>
+      <stop offset="1" stop-color="#18243A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B88A45"/>
+      <stop offset="0.5" stop-color="#F0D7A2"/>
+      <stop offset="1" stop-color="#A8793C"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#C79C5B" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#C79C5B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#D8C39B" stroke-opacity=".065" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="930" cy="175" r="280" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#gold)" stroke-opacity=".45" stroke-width="1.5">
+    <path d="M790 95L900 145L1030 82L1110 150L1005 245L865 265L790 95Z"/>
+    <path d="M900 145L1005 245M1030 82L1005 245M1110 150L865 265M790 95L1030 82"/>
+    <path d="M865 265L935 315L1080 285L1110 150"/>
+  </g>
+  <g fill="#E7C98D" stroke="#0B1220" stroke-width="5">
+    <circle cx="790" cy="95" r="6"/><circle cx="900" cy="145" r="7"/><circle cx="1030" cy="82" r="6"/>
+    <circle cx="1110" cy="150" r="7"/><circle cx="1005" cy="245" r="8"/><circle cx="865" cy="265" r="6"/>
+    <circle cx="935" cy="315" r="5"/><circle cx="1080" cy="285" r="5"/>
+  </g>
+  <g transform="translate(70 76)">
+    <rect x="0" y="0" width="4" height="205" rx="2" fill="url(#gold)"/>
+    <text x="34" y="35" fill="#D8B77A" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="5">PYTHON  /  LLMs  /  AGENTIC SYSTEMS</text>
+    <text x="30" y="112" fill="#F5F1E8" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="bold">Ahmad Nawaz</text>
+    <text x="34" y="158" fill="#D9C7A5" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="2">AGENTIC AI DEVELOPER</text>
+    <text x="34" y="192" fill="#9AA8BC" font-family="Arial, Helvetica, sans-serif" font-size="16">Building practical AI systems with purpose.</text>
+  </g>
+  <text x="1125" y="330" text-anchor="end" fill="#CDB17E" opacity=".75" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">AA / 25</text>
+</svg>
