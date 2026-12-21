@@ -1,13 +1,13 @@
 <!-- Profile README — Agentic Ahmad -->
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Ahmad Nawaz — Agentic AI Developer" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Ahmad Nawaz — AI Engineer | LLM & Autonomous Agents" width="100%" />
 
 <br/>
 
-### Python · LLM Applications · Agentic AI
+### AI Engineer | LLM & Autonomous Agents
 
-Building practical AI systems, tool-using agents, and knowledge-driven applications.
+Building practical AI applications, tool-using agents, and knowledge-driven systems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-agentic--ahmad--25-17243B?style=flat&logo=github&logoColor=E7C98D)](https://github.com/agentic-ahmad-25)
 [![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-17243B?style=flat&logo=googlemaps&logoColor=E7C98D)](https://www.google.com/maps/search/?api=1&query=Lahore%2C%20Pakistan)
@@ -18,15 +18,15 @@ Building practical AI systems, tool-using agents, and knowledge-driven applicati
 
 ## About
 
-I'm **Ahmad Nawaz**, a Python-focused developer building practical applications with **LLMs and Agentic AI**. I enjoy turning ideas into useful software: connecting models with tools, structuring multi-step workflows, and grounding responses in relevant information.
+I'm **Ahmad Nawaz**, a Python-focused developer building practical applications with **large language models (LLMs) and Agentic AI**. I enjoy turning ideas into useful software by connecting models with tools, structuring multi-step workflows, and grounding responses in relevant information.
 
-My current focus is on:
+My current focus:
 
+- LLM-powered applications and model integrations
 - Agentic AI workflows and tool-using assistants
 - Python application development
-- LLM integrations and prompt design
 - Retrieval-Augmented Generation (RAG)
-- Building and improving practical software projects
+- Practical software projects and iterative improvement
 
 ## Technical toolkit
 
@@ -38,7 +38,7 @@ My current focus is on:
 | Retrieval & Data | FAISS, SQLite, JSON, PDF processing |
 | Developer Tools | Git, GitHub, VS Code, PowerShell |
 
-*Tools listed reflect my current learning and project work; depth of experience varies by technology.*
+*Technologies reflect my current learning and project work; depth of experience varies by tool.*
 
 ## Selected work
 
@@ -53,7 +53,8 @@ Exploring domain-specific agent workflows for restaurant operations, education, 
 
 ## Learning & training
 
-**Certified Agentic AI Systems Engineer — IDEO College**  
+**Certified Agentic AI Systems Engineer — IDEO College**
+
 Completed training covering Python foundations, LLMs, prompt engineering, LangChain, LangGraph, RAG, vector search, multi-agent systems, automation concepts, and AI safety/deployment topics.
 
 ## Connect
