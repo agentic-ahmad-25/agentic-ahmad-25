@@ -7,7 +7,7 @@
 
 ### AI Engineer | LLM & Autonomous Agents
 
-Building practical AI applications, tool-using agents, and knowledge-driven systems.
+Building practical AI applications, LLM-powered workflows, and autonomous agents with Python.
 
 [![GitHub](https://img.shields.io/badge/GitHub-agentic--ahmad--25-17243B?style=flat&logo=github&logoColor=E7C98D)](https://github.com/agentic-ahmad-25)
 [![Location](https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-17243B?style=flat&logo=googlemaps&logoColor=E7C98D)](https://www.google.com/maps/search/?api=1&query=Lahore%2C%20Pakistan)
@@ -18,44 +18,54 @@ Building practical AI applications, tool-using agents, and knowledge-driven syst
 
 ## About
 
-I'm **Ahmad Nawaz**, a Python-focused developer building practical applications with **large language models (LLMs) and Agentic AI**. I enjoy turning ideas into useful software by connecting models with tools, structuring multi-step workflows, and grounding responses in relevant information.
+I'm **Ahmad Nawaz**, an AI Engineer focused on **LLM applications and autonomous agents**. I build and experiment with Python-based systems that connect language models to tools, workflows, and useful information sources.
 
-My current focus:
+My current areas of focus include:
 
-- LLM-powered applications and model integrations
-- Agentic AI workflows and tool-using assistants
-- Python application development
-- Retrieval-Augmented Generation (RAG)
-- Practical software projects and iterative improvement
+- Designing LLM-powered applications and tool-using agents
+- Building agent workflows with LangChain and LangGraph
+- Implementing Retrieval-Augmented Generation (RAG) pipelines
+- Exploring tracing, evaluation, and observability with LangSmith
+- Integrating model APIs and working with structured data
 
 ## Technical toolkit
 
 | Area | Technologies |
 |---|---|
 | Programming | Python, C (fundamentals), HTML, CSS |
-| AI & LLMs | Gemini API, Prompt Engineering, LLM Integrations |
-| Agent Frameworks | LangChain, LangGraph |
-| Retrieval & Data | FAISS, SQLite, JSON, PDF processing |
-| Developer Tools | Git, GitHub, VS Code, PowerShell |
+| LLMs & APIs | Google Gemini, LLM integration, prompt engineering |
+| Agent frameworks | LangChain, LangGraph |
+| RAG & retrieval | RAG concepts, FAISS, embeddings, document loading and processing |
+| Tracing & evaluation | LangSmith |
+| Data & storage | SQLite, JSON |
+| Developer tools | Git, GitHub, VS Code, PowerShell |
 
-*Technologies reflect my current learning and project work; depth of experience varies by tool.*
+*Skills reflect coursework, hands-on practice, and project work. Proficiency varies by technology.*
 
 ## Selected work
 
 ### TABEEB AI — Healthcare assistant prototype
-A terminal-based healthcare workflow prototype exploring patient and doctor interactions, consultation records, and report generation, with Gemini, LangChain tools, and LangGraph memory.
+A terminal-based healthcare workflow prototype exploring patient and doctor interactions, consultation records, and report generation, using Gemini, LangChain tools, and LangGraph memory.
 
 ### SoulChat — Private chat application
-A personal chat application project exploring frontend interfaces and real-time communication features. The public repository currently contains an early HTML/CSS starting point.
+A personal chat application project exploring frontend interfaces and real-time communication features. The public repository is an early-stage project.
 
 ### Industry-focused Agentic AI projects
-Exploring domain-specific agent workflows for restaurant operations, education, legal information, retail and other practical use cases. Some are coursework or prototypes rather than production deployments.
+Coursework and prototypes exploring domain-specific agent workflows for restaurant operations, education, legal information, and retail use cases. These are learning-stage projects, not claimed as production deployments.
 
-## Learning & training
+## Professional training
 
-**Certified Agentic AI Systems Engineer — IDEO College**
+**Agentic AI Systems Engineering — IDEO College**
 
-Completed training covering Python foundations, LLMs, prompt engineering, LangChain, LangGraph, RAG, vector search, multi-agent systems, automation concepts, and AI safety/deployment topics.
+Completed training and practical coursework covering:
+
+- Python foundations for AI application development
+- Large Language Models (LLMs) and prompt engineering
+- LangChain and tool integration
+- LangGraph and agent workflow design
+- Retrieval-Augmented Generation (RAG) and vector search
+- LangSmith for tracing and observing LLM applications
+- Multi-agent concepts, automation, and responsible AI practices
 
 ## Connect
 
